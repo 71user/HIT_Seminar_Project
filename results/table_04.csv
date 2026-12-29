@@ -1,0 +1,7 @@
+Model,Algorithm,Controls,TF-IDF,Complexity,Test AP
+A,Logistic regression,Yes,No,No,0.3203
+B,Logistic regression,Yes,No,Yes,0.3824
+C,Logistic regression,Yes,Yes,No,0.4445
+D,Random forest,Yes,No,No,0.3630
+E,Random forest,Yes,No,Yes,0.4029
+F,Logistic regression,Yes,Yes,Yes,0.4452

@@ -1,0 +1,6 @@
+"Step, applied in order",Removed,Remaining
+January 2019 through February 2020,"1,688","11,882"
+Exclude missing text and “No Text” placeholders,370,"11,512"
+Require Hebrew words and only Hebrew letters,"1,554","9,958"
+"Remove exact repeats, then reviewed near copies",216 + 24,"9,718"
+Require 50 eligible training posts per page,450,"9,268"

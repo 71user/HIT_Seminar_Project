@@ -1,0 +1,7 @@
+Evidence,FP (50),FN (50)
+Reviewer judged text sufficient,42 (84%),32 (64%)
+Reviewer judged text insufficient,3 (6%),15 (30%)
+Reviewer was unsure,5 (10%),3 (6%)
+Up to 10 cleaned Hebrew words,8 (16%),22 (44%)
+Live-broadcast wording,2 (4%),10 (20%)
+Video recorded as the media type,20 (40%),31 (62%)

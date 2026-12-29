@@ -1,0 +1,4 @@
+Split,Dates,Posts,Pages,Positive,Share
+Training,1 Jan–17 Sep 2019,"5,932",21,"1,472",24.8%
+Validation,18 Sep–30 Nov 2019,"1,081",19,319,29.5%
+Test,1 Dec 2019–29 Feb 2020,"2,255",19,668,29.6%

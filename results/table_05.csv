@@ -1,0 +1,9 @@
+Rung and system,Test AP,95% CI for AP,F1,Precision,Recall
+0   Prior rate,0.2962,0.221–0.386,0.457,0.296,1.000
+1   A   Controls,0.3203,0.241–0.420,0.456,0.301,0.946
+2   C   TF-IDF,0.4445,0.371–0.535,0.477,0.375,0.654
+3   G   AlephBERT¹,—,Validation only,—,—,—
+4   B   Complexity,0.3824,0.292–0.493,0.462,0.340,0.719
+5   F   TF-IDF + complexity,0.4452,0.371–0.536,0.479,0.376,0.659
+"D   Forest, controls",0.3630,0.272–0.478,0.455,0.300,0.937
+E   Forest + complexity,0.4029,0.304–0.524,0.474,0.352,0.726
