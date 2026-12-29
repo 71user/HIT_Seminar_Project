@@ -1,0 +1,10 @@
+data/
+*.zip
+*.env*
+*.pem
+*.key
+.venv/
+.idea/
+__pycache__/
+.DS_Store
+main.csv
