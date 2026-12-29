@@ -1,6 +1,6 @@
 # Predicting high comment volume on Israeli political Facebook pages
 
-HIT Applied Research Seminar · 29 December 2026 · v45
+HIT Applied Research Seminar ·   2026-2027 · v45
 
 Question: does Hebrew word length, segment length and word rarity improve ranking over length, timing and page controls? The chronological test covers 2,255 later posts on 19 familiar pages. The primary comparison is B minus A in average precision (AP).
 
